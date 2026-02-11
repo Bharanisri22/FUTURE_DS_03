@@ -1,11 +1,11 @@
 # FUTURE_DS_03
 Survey-Based Student Satisfaction Analysis
 
-###📌 Task Description
+#📌 Task Description
     This project analyzes student feedback data from a college event/course to understand overall satisfaction, identify strengths and weaknesses, and provide actionable insights.
 A detailed Word report and visualizations were created to summarize key metrics and trends.
 
-###📊 Analysis Overview
+#📊 Analysis Overview
 -Data Preparation & Cleaning
 -Removed unnecessary columns (e.g., Unnamed: 0, Student ID)
 -Renamed column headers for simplicity and clarity

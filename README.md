@@ -1,11 +1,11 @@
 # FUTURE_DS_03
 Survey-Based Student Satisfaction Analysis
 
-📌 Task Description
+###📌 Task Description
     This project analyzes student feedback data from a college event/course to understand overall satisfaction, identify strengths and weaknesses, and provide actionable insights.
 A detailed Word report and visualizations were created to summarize key metrics and trends.
 
-📊 Analysis Overview
+###📊 Analysis Overview
 -Data Preparation & Cleaning
 -Removed unnecessary columns (e.g., Unnamed: 0, Student ID)
 -Renamed column headers for simplicity and clarity
@@ -24,16 +24,16 @@ Calculated average scores for each feedback factor:
 -Computed overall satisfaction for each student
 -Classified students into Low, Medium, High satisfaction levels
 
-Visualization
+###Visualization
 -Average Feedback per Factor (Bar Chart)
 -Student Satisfaction Level Distribution (Bar Chart)
 
-🛠 Tools Used
+###🛠 Tools Used
 -Python (Pandas, Matplotlib)
 -Google Colab
 -python-docx 
 
-🎯 Skills Gained
+###🎯 Skills Gained
 -Data Cleaning & Preprocessing
 -Survey Data Analysis
 -Visualization of Feedback Trends
@@ -41,12 +41,12 @@ Visualization
 -Professional Report Creation with Charts & Explanations
 -Extracting Actionable Insights from Student Feedback
 
-📁 Project Files
+###📁 Project Files
 Notebook: Task3_Notebook.ipynb
 Report: Task3_Report.pdf
 
-✅ Conclusion
+###✅ Conclusion
 The analysis provides a clear overview of student feedback, highlighting strengths in concept clarity and presentations, while identifying areas for improvement such as assignment difficulty and doubt solving.This helps in improving course delivery and overall student experience.
 
-Created By
+###Created By
 Bharanisri P

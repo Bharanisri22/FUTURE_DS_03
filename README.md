@@ -1,52 +1,75 @@
 # FUTURE_DS_03
-Survey-Based Student Satisfaction Analysis
+# Survey-Based Student Satisfaction Analysis
 
-#📌 Task Description
-    This project analyzes student feedback data from a college event/course to understand overall satisfaction, identify strengths and weaknesses, and provide actionable insights.
-A detailed Word report and visualizations were created to summarize key metrics and trends.
+## 📌 Task 3 – College Event Feedback Analysis  
 
-#📊 Analysis Overview
--Data Preparation & Cleaning
--Removed unnecessary columns (e.g., Unnamed: 0, Student ID)
--Renamed column headers for simplicity and clarity
--Checked data types and handled missing/null values
--Feedback Analysis
+---
 
-Calculated average scores for each feedback factor:
--Subject Knowledge
--Concept Clarity
--Use of Presentations
--Assignment Difficulty
--Doubt Solving
--Course Structure
--Student Support
--Course Recommendation
--Computed overall satisfaction for each student
--Classified students into Low, Medium, High satisfaction levels
+## 📖 Project Description
 
-###Visualization
--Average Feedback per Factor (Bar Chart)
--Student Satisfaction Level Distribution (Bar Chart)
+This project focuses on analyzing student feedback survey data to understand overall satisfaction levels and identify key areas for improvement in course/event delivery.
+The dataset contains numerical ratings (1–10 scale) provided by students for various feedback factors such as subject knowledge, concept clarity, presentation effectiveness, assignment difficulty, doubt solving, course structure, student support, recommendation level, and overall satisfaction.
+The main objective of this task is to uncover satisfaction trends using data analysis and visualization techniques.
 
-###🛠 Tools Used
--Python (Pandas, Matplotlib)
--Google Colab
--python-docx 
+---
 
-###🎯 Skills Gained
--Data Cleaning & Preprocessing
--Survey Data Analysis
--Visualization of Feedback Trends
--Categorization of Satisfaction Levels
--Professional Report Creation with Charts & Explanations
--Extracting Actionable Insights from Student Feedback
+## 📊 Methodology
 
-###📁 Project Files
-Notebook: Task3_Notebook.ipynb
-Report: Task3_Report.pdf
+1. Loaded the dataset from Google Drive into Google Colab.
+2. Removed unnecessary columns from the dataset.
+3. Renamed column headers for better clarity and understanding.
+4. Checked data types and verified missing values.
+5. Calculated the average score for each feedback factor.
+6. Computed overall satisfaction scores.
+7. Categorized students into Low, Medium, and High satisfaction levels.
+8. Created visualizations to represent the analysis results.
 
-###✅ Conclusion
-The analysis provides a clear overview of student feedback, highlighting strengths in concept clarity and presentations, while identifying areas for improvement such as assignment difficulty and doubt solving.This helps in improving course delivery and overall student experience.
+---
 
-###Created By
-Bharanisri P
+## 📈 Visualizations Created
+
+- Bar Chart: Average Rating for Each Feedback Factor  
+- Bar Chart: Distribution of Student Satisfaction Levels  
+
+These visualizations help in identifying strong areas and improvement opportunities.
+
+---
+
+## 🛠 Tools & Technologies Used
+
+- Google Colab  
+- Python  
+- Pandas  
+- Matplotlib  
+- CSV Dataset (Survey Data)
+
+---
+
+## 🎯 Skills Gained
+
+- Data Cleaning and Preprocessing  
+- Data Analysis using Pandas  
+- Data Visualization  
+- Survey Data Interpretation  
+- Analytical Thinking  
+
+---
+
+## 📁 Project Files
+
+- Task3_Report.pdf  
+- Task3_Notebook.ipynb  
+- Dataset 
+
+---
+
+## ✅ Conclusion
+
+The analysis reveals variations in student feedback across different factors. Most students fall under the medium to high satisfaction category, indicating a generally positive experience with scope for improvement in certain areas.  
+
+This project demonstrates how survey data can be transformed into meaningful insights to support data-driven decision-making.
+
+---
+
+### 👩‍💻 Created by
+Bharanisri P  
